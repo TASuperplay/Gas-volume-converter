@@ -1,0 +1,14 @@
+{
+  "name": "ガス流量 単位換算",
+  "short_name": "ガス単位換算",
+  "description": "基準温度・基準圧力を指定してガス流量を相互換算します。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
